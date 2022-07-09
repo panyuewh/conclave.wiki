@@ -1,19 +1,19 @@
 |Conclave |Motion |Arrow |Note |
 |--- |--- |--- |--- |
 |Aggregate | | |Motion integrated |
-|Concat | | |Motion integrated |
+|Concat | | |Motion integrated - to be tested |
 |Close | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+|Create | | |Motion to do |
+|Join | | | |
+|Open | | |Motion integrated |
+|Project | | | |
+|Multiply | | | |
+|Divide | | | |
+|SortBy | | |Motion integrated |
+|DistinctCount | | | |
+|Filter | | | |
+|ConcatCols | | |Motion integrated - to be tested |
+|Limit | | | |
 | | | | |
 | | | | |
 | | | | |
