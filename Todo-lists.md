@@ -2,7 +2,7 @@
 |--- |--- |--- |--- |
 |Aggregate | | |Motion integrated |
 |Concat | | |Motion integrated - to be tested |
-|Close | | | |
+|Close | | |Motion integrated |
 |Create | | |Motion to do |
 |Join | | | |
 |Open | | |Motion integrated |
