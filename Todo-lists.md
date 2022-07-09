@@ -10,7 +10,7 @@
 |Multiply |Unary | |Arithmetic output:Any | |
 |Divide |Unary | |Arithmetic output: Vector/Scalar | |
 |SortBy |Unary | |Sort output:Any|Motion integrated |
-|DistinctCount |Unary | |Aggregate output:Scalar | |
+|DistinctCount |Unary | |Aggregate output:Scalar |Motion integrated - to be tested |
 |Filter |Unary | |Selections output:Any | |
 |ConcatCols |Binary | | |Motion integrated - to be tested |
 |Limit |Unary | | | |
